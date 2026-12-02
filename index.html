@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>متجر النخبة | تسوق بذكاء</title>
+    <link rel="stylesheet" href="get.css">
+    <script src="ind.js" defer></script>
+
+</head>
+<body>
+
+    <!-- شريط التنقل العلوي -->
+    <header class="navbar">
+        <div class="logo">متجر <span>النخبة</span></div>
+        <a href="#order-form" class="nav-cta">اطلب الآن</a>
+    </header>
+
+    <!-- الحاوية الرئيسية للمنتج -->
+    <main class="container">
+        
+        <!-- قسم عرض المنتج -->
+        <section class="product-showcase">
+            <div class="product-image">
+                <span class="badge">خصم 30% لفترة محدودة</span>
+                <img src="https://unsplash.com" alt="صورة المنتج">
+            </div>
+
+            <div class="product-info">
+                <div class="rating">⭐⭐⭐⭐⭐ (142 تقييم من عملائنا)</div>
+                <h1>ساعة ذكية رياضية مقاومة للماء - الإصدار الاحترافي</h1>
+                <p class="subtitle">تصميم عصري، بطارية تدوم 14 يومًا، وتتبع دقيق للنشاط الرياضي ونبضات القلب.</p>
+                
+                <div class="price-box">
+                    <span class="current-price">350 ج.م</span>
+                    <span class="old-price">500 ج.م</span>
+                </div>
+
+                <ul class="features">
+                    <li>✅ شحن سريع لجميع محافظات مصر</li>
+                    <li>✅ الدفع عند الاستلام بعد معاينة المنتج</li>
+                    <li>✅ ضمان استبدال مجاني لمدة 14 يومًا</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- نموذج الطلب المباشر السريع (One-Page Checkout) -->
+        <section id="order-form" class="checkout-card">
+            <h2>أكمل طلبك الآن في خطوة واحدة</h2>
+            <p class="form-note">الدفع عند الاستلام — لن تدفع شيئًا الآن</p>
+
+            <form id="fastOrderForm">
+                <div class="input-group">
+                    <label>الاسم بالكامل *</label>
+                    <input type="text" id="customerName" placeholder="اكتب اسمك الثلاثي" required>
+                </div>
+
+                <div class="input-group">
+                    <label>رقم الهاتف (يفضل واتساب) *</label>
+                    <input type="tel" id="customerPhone" placeholder="01xxxxxxxxx" required>
+                </div>
+
+                <div class="input-group">
+                    <label>المحافظة *</label>
+                    <select id="governorate" required>
+                        <option value="50">القاهرة والجيزة (شحن 50 ج.م)</option>
+                        <option value="60">الشرقية والدلتا (شحن 60 ج.م)</option>
+                        <option value="65">الإسكندرية ومدن القناة (شحن 65 ج.م)</option>
+                        <option value="80">محافظات الصعيد (شحن 80 ج.م)</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label>العنوان بالتفصيل *</label>
+                    <textarea id="address" rows="2" placeholder="اسم المدينة، الشارع، رقم العمارة أو علامة مميزة" required></textarea>
+                </div>
+
+                <!-- ملخص الفاتورة التلقائي -->
+                <div class="order-summary">
+                    <div class="summary-row">
+                        <span>سعر المنتج:</span>
+                        <span>350 ج.م</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>مصاريف الشحن:</span>
+                        <span id="shippingDisplay">50 ج.م</span>
+                    </div>
+                    <div class="summary-row total">
+                        <span>الإجمالي المطلوب عند الاستلام:</span>
+                        <span id="totalDisplay">400 ج.م</span>
+                    </div>
+                </div>
+
+                <button type="submit" class="submit-btn">تأكيد الطلب الآن 🛒</button>
+            </form>
+        </section>
+
+    </main>
+
+    <script src="ind.js"></script>
+</body>
+</html>
